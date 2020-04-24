@@ -3,9 +3,9 @@
 
 现用地址：
 
-http://www.xc1838.com
+http://www.aaff168.com
 
-永久地址：https ://www.xc1838.com
+永久地址：http ://www.aaff168.com
 
 如因各种原因以上方法均值打开（通常概率是万分之一），
 
